@@ -6,7 +6,7 @@
 
 一块给网络电台用的 3D 黑洞舞台：两万多台真实电台绕着一颗可以环绕、可以播放的黑洞运行。
 
-[English](README.en.md) · [MIT 许可](LICENSE) · [第三方声明](THIRD-PARTY-NOTICES.md) · [变更日志](CHANGELOG.md) · v1.2.6
+[English](README.en.md) · [MITNC-1.0 许可](LICENSE) · [第三方声明](THIRD-PARTY-NOTICES.md) · [变更日志](CHANGELOG.md) · v1.2.6
 
 </div>
 
@@ -208,7 +208,7 @@ Issue 与 PR 都欢迎。提交前请跑 `npm run build && npm test`，并且**�
 | 项目 | 许可 | 本站参考了它的什么能力 | 本站自己的做法 |
 | --- | --- | --- | --- |
 | [CXZAAA/dsh-radio](https://github.com/CXZAAA/dsh-radio) | MIT | 把电台做成 DSH 的常驻入口、切台不叠音、失败静默降级、曲目信息来自流内元数据、记忆上次收听与音量 | 入口放在左栏底部卡片，台源改用 2.4 万台内置快照；`icy-metaint` 由 Host 只读一个元数据块，失败按同台重连一次，偏好写入 `$DSH_HOME` 原子文件 |
-| [joeseesun/qiaomu-radio-dsh](https://github.com/joeseesun/qiaomu-radio-dsh) | GPL-3.0-or-later | 全球电台目录与分类浏览、按场景分组收听、本机口味记忆、系统媒体控制 | 目录改为构建期探活筛选的 Radio Browser 快照，分类收进黑洞舞台的 13 个流派形态；口味记在本机，不含任何 GPL 代码，因此本站仍以 MIT 发布 |
+| [joeseesun/qiaomu-radio-dsh](https://github.com/joeseesun/qiaomu-radio-dsh) | GPL-3.0-or-later | 全球电台目录与分类浏览、按场景分组收听、本机口味记忆、系统媒体控制 | 目录改为构建期探活筛选的 Radio Browser 快照，分类收进黑洞舞台的 13 个流派形态；口味记在本机，不含任何 GPL 代码，因此不改变上游 GPL 许可 |
 | [ebruneton/black_hole_shader](https://github.com/ebruneton/black_hole_shader) | BSD-3-Clause | 实时黑洞渲染的参考实现 | 直接沿用它预计算的零测地线查找表与 `TraceRay` 结构（唯一真正复制代码的地方），盘面材质、背景与相机自研；细节见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)，BSD 全文随包分发于 [LICENSE-BLACK_HOLE_SHADER](LICENSE-BLACK_HOLE_SHADER) 并内联在 `client.stage.js` 顶部 |
 | [three.js](https://github.com/mrdoob/three.js) | MIT | 全部三维渲染的基座 | 构建期内联进 `client.stage.js` |
 
@@ -216,4 +216,4 @@ Issue 与 PR 都欢迎。提交前请跑 `npm run build && npm test`，并且**�
 
 ## 许可
 
-代码以 [MIT](LICENSE) 发布。第三方组件与数据的来源、许可与义务见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+代码以 [MITNC-1.0](LICENSE) 发布。第三方组件与数据的来源、许可与义务见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
