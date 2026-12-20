@@ -6,7 +6,7 @@
 
 A 3-D black-hole stage for internet radio: over twenty thousand real stations orbit a hole you can orbit, zoom into and play.
 
-[中文](README.md) · [MIT license](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Changelog](CHANGELOG.en.md) · v1.2.6
+[中文](README.md) · [MITNC-1.0 license](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Changelog](CHANGELOG.en.md) · v1.2.6
 
 </div>
 
@@ -216,4 +216,4 @@ The performance targets and the adaptive-precision policy (give up resolution be
 
 ## License
 
-Code is released under [MIT](LICENSE). Sources, licences and obligations for third-party components and data are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Code is released under [MITNC-1.0](LICENSE). Sources, licences and obligations for third-party components and data are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
